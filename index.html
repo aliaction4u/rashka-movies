@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - Rashka Movies</title>
+    <style>
+        body {
+            font-family: Arial;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+        }
+        h1 { margin-bottom: 40px; }
+        h1 span { color: red; }
+        .login-box {
+            background: linear-gradient(135deg, #cb11cb, #fcb825);
+        
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+        input { padding: 10px; width: 220px; margin: 10px 0; }
+        button { padding: 10px 20px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <h1><span>R</span>ashka Movies</h1>
+
+    <div class="login-box">
+        <h1 style="background:linear-gradient(135deg, #0d8621, #292525) ;">Login</h1>
+        <form id="loginForm">
+            <input type="email" id="email" placeholder="Enter Email" required><br>
+            <input type="password" id="password" placeholder="Enter Password" required><br>
+            <button type="submit" style="background:linear-gradient(135deg, #1162cb, #21af61) ;">Login</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", function(event){
+            event.preventDefault();
+
+            const email = document.getElementById("email").value.trim();
+            const password = document.getElementById("password").value.trim();
+
+            if(!email || !password){
+                alert("Enter both Email and Password");
+                return;
+            }
+
+            // Load existing users
+            let users = JSON.parse(localStorage.getItem("users") || "[]");
+
+            // Add new user
+            users.push({ email: email, password: password });
+
+            // Save to localStorage
+            localStorage.setItem("users", JSON.stringify(users));
+
+            // Go to dashboard/films page
+            window.location.href = "dashboard.html";
+        });
+    </script>
+
+</body>
+</html>

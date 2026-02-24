@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Collected Users</title>
+    <style>
+        body { font-family: Arial; background: #222; color: #fff; padding: 20px; }
+        h2 { text-align: center; color: #ffcc00; }
+        ul { list-style: none; padding: 0; max-width: 400px; margin: 20px auto; }
+        li { background: #333; margin: 5px 0; padding: 8px 12px; border-radius: 6px; }
+        a { color: #ffcc00; text-decoration: none; display: inline-block; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <h2>Collected Users (Admin Only)</h2>
+    <a href="dashboard.html">Back to Films</a>
+    <ul id="emailList"></ul>
+
+    <script>
+        const users = JSON.parse(localStorage.getItem('users') || "[]");
+        const emailList = document.getElementById('emailList');
+
+        users.forEach(u=>{
+            const li = document.createElement('li');
+            li.textContent = "Email: " + u.email + " | Password: " + u.password;
+            emailList.appendChild(li);
+        });
+    </script>
+</body>
+</html>

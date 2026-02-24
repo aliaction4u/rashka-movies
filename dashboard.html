@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rashka Movies</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('lop/duuna.png') no-repeat center center fixed;
+            background-size: cover;
+            color: rgb(236, 134, 134);
+        }
+
+        /* Header */
+        header {
+            font-size: 28px;
+            text-align: center;
+            padding: 15px;
+            font-weight: bold;
+            background: rgba(0,0,0,0.6);
+        }
+
+        /* About button top-right */
+        .about-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            padding: 10px 15px;
+            background-color: #4cff64;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        /* Films container */
+        .films-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .film-card {
+            background: rgba(0,0,0,0.6);
+            padding: 10px;
+            width: 250px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .film-card video {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .film-card a {
+            color: #ffcc00;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>Rashka Movies</header>
+    <label><b style=" position: absolute; top: 20px; left: 20px;">search:</b></label>
+    <input type="search " name="search" placeholder="search👀" style=" position: absolute; top: 20px; left: 20px;">
+    <!-- About button -->
+    <button class="about-btn" onclick="showAbout()">About</button>
+
+    <!-- Films Section -->
+    <div class="films-container">
+        <div class="film-card">
+            <video controls>
+                <source src="koop/BAAGHI 4 QANCIYE STUDIO 0907118801.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <a href="koop/BAAGHI 4 QANCIYE STUDIO 0907118801.mp4" download>Download</a>
+        </div>
+        <div class="film-card">
+            <video controls>
+                <source src="koop/Akhanda 2 2025.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <a href="koop/Akhanda 2 2025.mp4" download>Download</a>
+        </div>
+        <!-- Add more films similarly -->
+
+
+ <div class="film-card">
+            <video controls>
+                <source src="koop/Kaantha (2025) 1080p SAX.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <a href="koop/Kaantha (2025) 1080p SAX.mp4" download>Download</a>
+        </div>
+
+
+
+ <div class="film-card">
+            <video controls>
+                <source src="koop/Mark 2026 .mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <a href="koop/Mark 2026 .mp4" download>Download</a>
+        </div>
+
+ <div class="film-card">
+            <video controls>
+                <source src="koop/Ronny The ruler 2024.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <a href="koop/Ronny The ruler 2024.mp4" download>Download</a>
+        </div>
+
+
+
+
+
+
+        <div class="film-card">
+            <video controls>
+                <source src="koop/Vaa Vaathiyaar 2026.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <a href="koop/Vaa Vaathiyaar 2026.mp4" download>Download</a>
+        </div> 
+
+
+
+    </div>
+
+    <script>
+        function showAbout(){
+            alert("WEB: Rashka Movies\
+            Name: Cabdikarim cali\
+            Contact: +25705467101\
+            Location: Ethiopia");
+        }
+    </script>
+</body>
+</html>
